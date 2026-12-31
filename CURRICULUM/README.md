@@ -1,14 +1,18 @@
-# The 100-Topic Curriculum
+# Curriculum
 
-The curriculum is the project's initial educational map: from understanding life and humanity, through examining civilization's systems, toward imagining and implementing better possibilities.
+The curriculum is the project's educational map: from understanding life and humanity, through examining civilization's systems, toward imagining and implementing better possibilities.
 
-## The learning journey
+## Current status
 
-- **Understand:** Chapters 1–8 establish shared knowledge about life, people, society, essential systems, cooperation, knowledge, technology, and ethics.
-- **Imagine:** Chapter 9 explores what a life-supporting civilization could look like.
-- **Build:** Chapter 10 develops the habits needed to translate ideas into practical improvements.
+The original 100-topic curriculum remains the repository baseline. [Curriculum 2.0](REVISION-2.0-CANDIDATE.md) is a proposed revision undergoing validation; it has not yet replaced the original chapter files.
 
-## Chapters
+## Proposed learning journey
+
+- **Understand:** Build shared knowledge about the planet, knowledge itself, human beings, history, essential systems, economics, governance, cooperation, technology, culture, and ethics.
+- **Imagine:** Apply that understanding to explore better civilizational arrangements and principles.
+- **Build:** Evaluate proposals, test improvements, and understand the practical challenges of transition.
+
+## Original baseline chapters
 
 | # | Chapter | Topics |
 |---|---|---:|
@@ -33,5 +37,7 @@ A topic is a starting point, not a finished script. Before publishing:
 5. Develop one clear visual or whiteboard explanation.
 6. Connect the concept to lived experience.
 7. End with an open question or practical invitation.
+
+See the [episode development template](../EPISODE_DEVELOPMENT/EPISODE_TEMPLATE.md) and [pilot plan](../EPISODE_DEVELOPMENT/PILOT-SEASON.md).
 
 Topics may be refined as research reveals gaps, overlap, or better sequencing. Preserve the overall North Star and document substantive curriculum changes.
