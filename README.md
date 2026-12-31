@@ -20,20 +20,21 @@ Make essential knowledge about life, humanity, society, and our planet accessibl
 2. **Imagine** — explore better possibilities, principles, and designs.
 3. **Build** — translate understanding into practical, testable improvements.
 
-## The 10 chapters
+## Curriculum
 
-1. [Understanding Life and Our Place in the Universe](CURRICULUM/01-understanding-life.md) — Topics 1–8
-2. [Understanding Human Beings](CURRICULUM/02-understanding-human-beings.md) — Topics 9–18
-3. [Understanding How Society Works](CURRICULUM/03-understanding-society.md) — Topics 19–30
-4. [Understanding the Systems That Sustain Life](CURRICULUM/04-life-support-systems.md) — Topics 31–40
-5. [Understanding How We Can Work Together](CURRICULUM/05-cooperation.md) — Topics 41–50
-6. [Understanding Knowledge, Education, and Truth](CURRICULUM/06-knowledge-and-truth.md) — Topics 51–60
-7. [Understanding Technology and the Future](CURRICULUM/07-technology-and-future.md) — Topics 61–70
-8. [Understanding Ethics, Responsibility, and Coexistence](CURRICULUM/08-ethics-and-responsibility.md) — Topics 71–80
-9. [Understanding What a Better Civilization Could Look Like](CURRICULUM/09-imagining-better-civilization.md) — Topics 81–95
-10. [Understanding How to Actually Get There](CURRICULUM/10-implementation.md) — Topics 96–100
+The repository's original 100-topic curriculum remains the baseline while **Curriculum 2.0** is reviewed.
 
-See the [complete curriculum index](CURRICULUM/README.md), [project charter](PROJECT_CHARTER.md), [foundational principles](FOUNDATIONAL_PRINCIPLES.md), and [evolving civilization blueprint](CIVILIZATION_BLUEPRINT/README.md).
+- [Original curriculum index](CURRICULUM/README.md)
+- [Curriculum 2.0 candidate and validation notes](CURRICULUM/REVISION-2.0-CANDIDATE.md)
+
+## Episode development
+
+- [Reusable episode research and production template](EPISODE_DEVELOPMENT/EPISODE_TEMPLATE.md)
+- [Three-episode pilot development plan](EPISODE_DEVELOPMENT/PILOT-SEASON.md)
+
+## Foundational documents
+
+See the [project charter](PROJECT_CHARTER.md), [foundational principles](FOUNDATIONAL_PRINCIPLES.md), and [evolving civilization blueprint](CIVILIZATION_BLUEPRINT/README.md).
 
 ## Editorial commitments
 
@@ -53,8 +54,9 @@ People become better equipped to understand interconnected systems, evaluate cla
 
 ## Project status
 
-**Stage:** Foundation and curriculum established.  
-**Curriculum:** Initial 100-topic framework; subject to evidence-informed refinement.  
+**Stage:** Curriculum revision and pilot-method development.  
+**Curriculum:** Original 100-topic baseline retained; Curriculum 2.0 is proposed, not yet canonical.  
+**Production:** Episode template and first three pilot outlines drafted; research and audience testing remain.  
 **Blueprint:** Not a finished design. It will be developed incrementally as topics are researched and discussed.
 
 This repository is the source of truth for the project's purpose, curriculum, and evolving framework.
