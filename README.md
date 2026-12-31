@@ -32,6 +32,7 @@ The repository's original 100-topic curriculum remains the baseline while **Curr
 - [Reusable episode research and production template](EPISODE_DEVELOPMENT/EPISODE_TEMPLATE.md)
 - [Three-episode pilot development plan](EPISODE_DEVELOPMENT/PILOT-SEASON.md)
 - [Episode 1 research brief, evidence ledger, storyboard, and script draft](EPISODE_DEVELOPMENT/EPISODE-01-RESEARCH-AND-SCRIPT.md)
+- [Episode 1 scientific and editorial review pass](EPISODE_DEVELOPMENT/EPISODE-01-REVIEW-PASS.md)
 
 ## Foundational documents
 
